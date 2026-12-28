@@ -2,4 +2,4 @@
 
 Interaktivni 3D model zgrada Pineta (Štinjan) i Maslina (Banjole).
 
-Cloudflare: grana `main`, build `node build.mjs`. Workers deploy `npx wrangler deploy` (wrangler.jsonc), za Pages output `dist`.
+Cloudflare Workers: grana `main`, deploy `npx wrangler deploy` objavljuje `static/` izravno (wrangler.jsonc), build naredba nije potrebna. Za Pages: build `node build.mjs`, output `dist`.
